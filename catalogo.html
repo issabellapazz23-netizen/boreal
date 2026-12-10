@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<title>Catálogo | Boreal Design</title>
+<meta name="description" content="Catálogo de regalos personalizados de Boreal Design.">
+</head>
+<body data-page="catalog">
+<div id="site-header"></div>
+<main class="wrap catalog">
+  <h1>Catálogo</h1>
+  <div class="toolbar">
+    <div class="toolbar-left"><button type="button" class="pill" id="filter-btn">Filtrar</button><span id="count"></span></div>
+    <label class="sort">Ordenar por
+      <select id="sort">
+        <option value="az">Alfabético, A-Z</option>
+        <option value="za">Alfabético, Z-A</option>
+        <option value="min">Precio, menor a mayor</option>
+        <option value="max">Precio, mayor a menor</option>
+      </select>
+    </label>
+  </div>
+  <div class="chips" id="filter-panel" hidden></div>
+  <div class="pgrid" id="grid"></div>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>

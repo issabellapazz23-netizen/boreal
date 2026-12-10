@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<title>Boreal Design | Detalles que cuentan historias</title>
+<meta name="description" content="Regalos personalizados y artesanales hechos a mano en Cali: cuadros con flores, álbumes, fotos polaroid y vasos personalizados.">
+</head>
+<body data-page="home">
+<div id="site-header"></div>
+<main>
+  <section class="hero">
+    <img src="assets/img/hero.jpg" alt="Ramo de rosas rosadas y blancas con mariposas doradas">
+    <div class="wrap hero-text">
+      <p class="eyebrow">Hecho a mano en Cali</p>
+      <h1>Detalles que cuentan historias</h1>
+      <p class="lead">Regalos personalizados y artesanales, diseñados desde cero para las personas que más quieres.</p>
+      <a class="btn" href="catalogo.html">Crea tu regalo desde cero</a>
+    </div>
+  </section>
+  <section class="designer">
+    <div class="wrap designer-grid">
+      <img src="assets/img/cuadro-rosas.jpg" alt="Cuadro con collage de fotos, rosas rojas y flores amarillas de papel">
+      <div>
+        <p class="eyebrow">Personalización hecha a mano en Cali</p>
+        <h2>Tu diseñadora personal</h2>
+        <p>Ningún diseño es igual al anterior. Creamos cada detalle desde cero según tu ocasión y te acompañamos con trato directo, desde la primera idea hasta la entrega.</p>
+        <ul class="quote">
+          <li>Bocetos previos casi ilimitados hasta lograr tu total satisfacción.</li>
+          <li>Empaques con identidad de marca, listos para sorprender.</li>
+          <li>Alianzas con floristerías y pastelerías de Cali para complementar tu regalo.</li>
+        </ul>
+        <a class="btn" id="quote-link" target="_blank" rel="noopener" href="#">Cotiza tu diseño</a>
+      </div>
+    </div>
+  </section>
+  <section class="about">
+    <div class="wrap">
+      <h2>Lo que nos mueve</h2>
+      <div class="about-grid">
+        <article><h3>Misión</h3><p>Crear productos hechos a mano, llenos de creatividad y calidad para todo tipo de eventos, ofreciendo un diseño que se adapte a cada cliente.</p></article>
+        <article><h3>Visión</h3><p>Ser una marca reconocida a nivel nacional por la creación de regalos artesanales, destacándonos por la personalización, innovación, creatividad y calidad.</p></article>
+        <article class="tint"><h3>Valores</h3><p>Creatividad · Confianza · Innovación · Calidad · Pasión · Compromiso</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="products">
+    <div class="wrap">
+      <div class="products-head"><h2>Nuestros productos</h2><a href="catalogo.html">Ver todo</a></div>
+      <div class="pgrid" id="home-grid"></div>
+    </div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/pages.js"></script>
+<script>document.getElementById("quote-link").href="https://wa.me/"+SITE.whatsapp+"?text="+encodeURIComponent(SITE.generalMessage);</script>
+</body>
+</html>
