@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boreal | Regalos personalizados</title>
+<meta name="description" content="Cuadros con flores de papel, ramos, libretas, vasos y fotos impresas personalizados. Pide por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%9C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#inicio" data-site="name"></a>
+  <nav>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#pedir">Cómo pedir</a>
+    <a class="btn btn-small" data-whatsapp href="#">WhatsApp</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-text">
+      <h1 data-site="heroTitle"></h1>
+      <p data-site="heroText"></p>
+      <div class="actions">
+        <a class="btn" href="#catalogo">Ver catálogo</a>
+        <a class="btn btn-ghost" data-whatsapp href="#">Cotizar mi regalo</a>
+      </div>
+    </div>
+    <div class="hero-pics">
+      <img class="p1" src="assets/img/cuadro-girasoles.jpg" alt="Cuadro con girasoles de papel y foto familiar">
+      <img class="p2" src="assets/img/ramo-rosas.jpg" alt="Ramo de rosas rosadas y blancas con mariposas doradas">
+      <img class="p3" src="assets/img/vaso.jpg" alt="Vaso de vidrio con ilustración personalizada">
+    </div>
+  </section>
+  <section class="catalog" id="catalogo">
+    <h2>Catálogo</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section class="steps" id="pedir">
+    <h2>Cómo pedir</h2>
+    <ol id="steps"></ol>
+  </section>
+</main>
+<footer class="foot">
+  <p data-site="footerText"></p>
+  <p>
+    <a data-whatsapp href="#">WhatsApp</a>
+    <a data-instagram href="#" target="_blank" rel="noopener">Instagram</a>
+  </p>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
